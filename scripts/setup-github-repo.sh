@@ -2,17 +2,17 @@
 set -euo pipefail
 
 RULESET_FILE=".github/rulesets/main.json"
-RULESET_NAME="main-schutz"
+RULESET_NAME="main-protection"
 REPO="$(gh repo view --json nameWithOwner --jq .nameWithOwner)"
 
-# Merge-Einstellungen: nur Squash, Branch nach Merge automatisch löschen
+# Merge settings: allow squash merge only, delete head branch after merge
 gh repo edit "$REPO" \
   --enable-squash-merge \
   --enable-merge-commit=false \
   --enable-rebase-merge=false \
   --delete-branch-on-merge
 
-# Ruleset anlegen oder aktualisieren (kein Duplikat bei erneutem Ausführen)
+# Create or update the ruleset (idempotent: running again does not create a duplicate)
 EXISTING_ID="$(gh api "repos/$REPO/rulesets" --jq ".[] | select(.name==\"$RULESET_NAME\") | .id")"
 
 if [ -n "$EXISTING_ID" ]; then

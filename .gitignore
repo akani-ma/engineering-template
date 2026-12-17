@@ -14,7 +14,7 @@ build/
 .coverage
 htmlcov/
 
-# secrets
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
@@ -22,10 +22,10 @@ htmlcov/
 # macOS
 .DS_Store
 
-# Editor (geteilte VS-Code-Einstellungen bleiben drin)
+# Editor (shared VS Code settings are kept)
 .vscode/*
 !.vscode/settings.json
 !.vscode/extensions.json
 
-# Claude Code: personal Settings
+# Claude Code: personal local settings
 .claude/settings.local.json
