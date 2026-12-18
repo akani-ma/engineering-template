@@ -14,6 +14,8 @@
 - [ ] Keine Secrets, Tokens oder `.env`-Inhalte im Diff
 - [ ] Neue Fremdbausteine per Hash gepinnt, Herkunft und Lizenz geprüft
 - [ ] Doku angepasst, falls nötig
+- [ ] `CHANGELOG.md` unter „Unreleased“ ergänzt, falls für Nutzer relevant
+
 
 ## Hinweise
 
