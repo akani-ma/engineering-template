@@ -1,0 +1,32 @@
+# pre-commit hooks for this repository.
+# Install once per clone:  pre-commit install
+# Run against all files:   pre-commit run --all-files
+# Update pinned versions:  pre-commit autoupdate
+
+repos:
+  # Generic file hygiene checks, pinned to a fixed release tag.
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: 3e8a8703264a2f4a69428a0aa4dcb512790b2c8c  # frozen: v6.0.0
+    hooks:
+      # Strip trailing whitespace at the end of lines.
+      - id: trailing-whitespace
+      # Ensure every file ends with exactly one newline.
+      - id: end-of-file-fixer
+      # Validate YAML syntax.
+      - id: check-yaml
+      # Validate JSON syntax.
+      - id: check-json
+      # Block accidentally committed large files (default limit: 500 KB).
+      - id: check-added-large-files
+      # Block files that still contain merge conflict markers.
+      - id: check-merge-conflict
+
+  # Secret scanning with the system-wide gitleaks binary (not installed by pre-commit).
+  - repo: local
+    hooks:
+      - id: gitleaks
+        name: gitleaks (scan staged changes for secrets)
+        entry: gitleaks git --pre-commit --staged --redact
+        language: system
+        # gitleaks reads the staged diff itself, so no file names are passed.
+        pass_filenames: false
