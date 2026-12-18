@@ -9,8 +9,9 @@
 ## Unterstützte Versionen
 
 Dieses Repository ist ein Template für agentisches Programmieren mit Claude Code.
-Es gibt keine Releases mit eigenem Support: Korrekturen fließen nur in den
-aktuellen Stand des Branches `main` ein.
+Unterstützt wird nur die jeweils neueste Version. Korrekturen fließen in den
+Branch `main` und in die nächste Version ein; ältere Versionen erhalten keine
+eigenen Korrekturen.
 
 ## Sicherheitslücke melden
 
@@ -25,7 +26,7 @@ Nutze stattdessen die private Meldefunktion von GitHub:
    die Schritte, mit denen es sich nachvollziehen lässt.
 
 Schicke in deiner Meldung bitte keine echten Secrets, Tokens oder
-Zugangsdaten mit. Ein Platzhalter und die Angabe, in welcher Datei und Zeile das Secret steht, reichen aus
+Zugangsdaten mit. Ein Platzhalter und die Angabe, in welcher Datei und Zeile das Secret steht, reichen aus.
 
 ## Was du erwarten kannst
 
