@@ -1,10 +1,10 @@
 # pre-commit hooks for this repository.
 # Install once per clone:  pre-commit install
 # Run against all files:   pre-commit run --all-files
-# Update pinned versions:  pre-commit autoupdate
+# Update pinned versions:  pre-commit autoupdate --freeze
 
 repos:
-  # Generic file hygiene checks, pinned to a fixed release tag.
+    # Generic file hygiene checks, pinned to a commit hash (tag in the comment).
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: 3e8a8703264a2f4a69428a0aa4dcb512790b2c8c  # frozen: v6.0.0
     hooks:
