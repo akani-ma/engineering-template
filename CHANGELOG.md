@@ -22,5 +22,8 @@ die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - `CONTRIBUTING.md` und eine Vorlage für Pull Requests.
 - Architekturentscheidungen (ADRs 0001 bis 0004) mit Vorlage in `docs/adr/`.
 - MIT-Lizenz und dieser Changelog.
+- `README.md` mit Überblick über die Bausteine, Schnellstart für neue
+  Projekte, Liste der anzupassenden Dateien und empfohlener
+  Sandbox-Einstellung für Claude Code.
 
 [Unreleased]: https://github.com/akani-ma/engineering-template/commits/main
