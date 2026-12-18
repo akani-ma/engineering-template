@@ -7,6 +7,8 @@ die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-18
+
 ### Hinzugefügt
 
 - Ruleset für den Default-Branch: Änderungen nur per Pull Request,
@@ -26,4 +28,5 @@ die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
   Projekte, Liste der anzupassenden Dateien und empfohlener
   Sandbox-Einstellung für Claude Code.
 
-[Unreleased]: https://github.com/akani-ma/engineering-template/commits/main
+[Unreleased]: https://github.com/akani-ma/engineering-template/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/akani-ma/engineering-template/releases/tag/v0.1.0
