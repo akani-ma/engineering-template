@@ -16,9 +16,13 @@ und weiterentwickle.
   etwas ändern möchtest, eröffne bitte zuerst ein Issue.
 - Sicherheitslücken bitte nicht über Issues melden, sondern wie in
   [SECURITY.md](SECURITY.md) beschrieben.
+- Du kannst das Template unter der [MIT-Lizenz](LICENSE) für eigene
+  Projekte nutzen („Use this template“).
+
 
 Die folgenden Abschnitte beschreiben, wie ich in diesem Repo arbeite.
 Sie gelten auch für Projekte, die aus dem Template entstehen.
+
 
 ## Voraussetzungen
 
@@ -40,8 +44,10 @@ fällt nicht still aus.
 1. Branch von `main` anlegen, z. B. `docs/kurze-beschreibung`.
    Auf `main` selbst lässt sich nicht pushen.
 2. Kleine, thematisch abgeschlossene Commits.
-3. Pull Request nach `main` stellen und die Vorlage ausfüllen.
-4. Gemergt wird per Squash-Merge: Der PR-Titel wird zur
+3. Für Nutzer relevante Änderungen in [CHANGELOG.md](CHANGELOG.md)
+   unter „Unreleased“ eintragen.
+4. Pull Request nach `main` stellen und die Vorlage ausfüllen.
+5. Gemergt wird per Squash-Merge: Der PR-Titel wird zur
    Commit-Nachricht auf `main`.
 
 ## Konventionen

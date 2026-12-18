@@ -81,3 +81,6 @@ nichts überspringen.
 - Alle pre-commit-Hooks grün; sobald es Tests gibt, auch die Tests.
 - Änderungen kurz zusammengefasst und eine Commit-Nachricht nach
   Conventional Commits vorgeschlagen.
+- Bei Änderungen, die für Nutzer des Templates relevant sind: einen Eintrag
+  unter "Unreleased" in `CHANGELOG.md` ergänzen (Deutsch, Kategorien nach
+  Keep a Changelog).
