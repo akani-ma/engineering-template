@@ -1,4 +1,4 @@
-# 0002: Schutz zuerst, dann Inhalte
+# 0003: Schutz zuerst, dann Inhalte
 
 - Status: angenommen
 - Datum: 2026-12-18
@@ -18,9 +18,11 @@ Bevor inhaltliche Dateien dazukommen, stehen die Schutzmechanismen:
    Squash-Merge, kein Force-Push, kein Löschen. 0 erforderliche Approvals,
    weil ich allein arbeite. Das Ruleset liegt als JSON in
    `.github/rulesets/main.json`; `scripts/setup-github-repo.sh` wendet es
-   an und setzt Merge- und Sicherheitseinstellungen (Dependabot, bei
-   öffentlichen Repos Secret Scanning, Push Protection und private
-   Meldungen von Sicherheitslücken). Das Skript ist wiederholbar.
+   an und setzt Merge-Einstellungen (nur Squash-Merge, Branch nach dem
+   Merge automatisch löschen mit `--delete-branch-on-merge`) und
+   Sicherheitseinstellungen (Dependabot, bei öffentlichen Repos Secret
+   Scanning, Push Protection und private Meldungen von
+   Sicherheitslücken). Das Skript ist wiederholbar.
 2. **pre-commit:** Vor jedem Commit laufen Datei-Prüfungen und Gitleaks.
    Gitleaks läuft als systemweit installiertes Programm
    (`language: system`) und zeigt Funde nur geschwärzt an (`--redact`).
@@ -29,7 +31,8 @@ Bevor inhaltliche Dateien dazukommen, stehen die Schutzmechanismen:
    prüfe ich Herkunft, Pflege, Lizenz und bei kleinem Umfang den Code.
 4. **Claude Code:** Strict Sandbox Mode (blockierte Befehle werden nicht
    außerhalb der Sandbox wiederholt; ohne Sandbox startet Claude Code
-   nicht) und Start im manuellen Berechtigungsmodus.
+   nicht) und Start im manuellen Berechtigungsmodus. Welche Regeln
+   Agenten zusätzlich befolgen, steht in ADR 0004.
 
 ## Konsequenzen
 
@@ -42,7 +45,8 @@ Bevor inhaltliche Dateien dazukommen, stehen die Schutzmechanismen:
 - Die Gitleaks-Version steht nicht im Repo, weil das Programm systemweit
   installiert ist.
 - Die Sandbox-Einstellungen liegen bisher nur lokal
-  (`.claude/settings.local.json`); ins Template kommen sie in Phase 2.
+  (`.claude/settings.local.json`). Später geplant: sie ins Template
+  übernehmen.
 - In privaten Repos aus dem Template fehlen Secret Scanning und private
   Meldungen, weil GitHub sie dort nicht kostenlos anbietet.
 

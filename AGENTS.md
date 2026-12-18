@@ -36,6 +36,8 @@ nichts überspringen.
 - Commit-Nachrichten im Format Conventional Commits auf Englisch,
   z. B. `docs: add contributing guide`.
 - Code-Kommentare auf Englisch, Dokumentation auf Deutsch.
+- Grundsatzentscheidungen stehen in `docs/adr/`. Widerspricht eine Aufgabe
+  einem ADR: fragen. Neue Grundsatzentscheidungen als ADR vorschlagen.
 
 ## GitHub CLI
 
